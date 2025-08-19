@@ -21,3 +21,14 @@ bun index.ts
 ```
 bun test test/integration.test.ts 
 ```
+
+# ENV
+
+```
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+SQS_QUEUE_URL=
+SQS_QUEUE_URL_RESPONSE=
+ SNS_TOPIC_ARN=
+
+```
